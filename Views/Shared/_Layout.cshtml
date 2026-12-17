@@ -3,17 +3,17 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>@ViewData["Title"] - Pati Veteriner Kliniği</title>
+    <title>@ViewData["Title"] - Bvet</title>
     <script type="importmap"></script>
     <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <link rel="stylesheet" href="~/VeterinerKlinik.styles.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-lg navbar-light border-bottom mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-controller="Home" asp-action="Index">Pati Veteriner</a>
+    <header class="ust-serit">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand marka" asp-controller="Home" asp-action="Index"><span class="marka-rozet">B</span>Bvet</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-label="Menüyü aç/kapat">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -47,7 +47,7 @@
             </div>
         </nav>
     </header>
-    <div class="container">
+    <div class="container sayfa">
         <vc:yaklasan-asi />
         <main role="main" class="pb-3">
             @if (TempData["Mesaj"] != null)
@@ -62,9 +62,10 @@
         </main>
     </div>
 
-    <footer class="border-top footer text-muted">
+    <footer class="alt-serit">
         <div class="container">
-            &copy; 2026 - Pati Veteriner Kliniği
+            <span>Bvet · Serdivan</span>
+            <span>Randevu ve hasta takibi</span>
         </div>
     </footer>
     <script src="~/lib/jquery/dist/jquery.min.js"></script>

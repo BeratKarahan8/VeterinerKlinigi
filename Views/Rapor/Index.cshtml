@@ -1,20 +1,23 @@
 <h2>Hizmet raporu</h2>
-<p class="text-muted">Bu sayfa veriyi doğrudan veritabanından basmaz. jQuery, <code>GET /api/rapor/hizmetler</code> ucunu çağırır. Sorgu LINQ <code>group by</code> ile kurulur.</p>
+<p class="text-muted">Hizmete göre randevu sayısı ve ciro. Reddedilen randevular bu tabloya girmez.</p>
 <table class="table bg-white" id="raporTablo">
     <thead><tr><th>Hizmet</th><th>Randevu sayısı</th><th>Ciro</th></tr></thead>
     <tbody></tbody>
 </table>
-<h3 class="h6">Ham cevap</h3>
-<pre id="hamJson" class="kart"></pre>
 
-<h3 class="h5 mt-4">Diğer API uçları</h3>
-<ul>
-    <li><code>GET /api/hekimler</code> — 200, hekim DTO listesi</li>
-    <li><code>GET /api/uygun-saatler?hizmetId=1&amp;tarih=2026-12-15</code> — 200 veya 400 / 404</li>
-    <li><code>GET /api/hayvanlar/{id}/asilar</code> — 200 veya 404</li>
-    <li><code>POST /api/hayvanlar/{id}/asilar</code> — 201</li>
-    <li><code>GET /api/rapor/hizmetler</code> — yalnızca admin, 200</li>
-</ul>
+<button class="btn btn-outline-success btn-sm mt-3" type="button" data-bs-toggle="collapse" data-bs-target="#hamCevap" aria-expanded="false">
+    API cevabını göster
+</button>
+<div class="collapse" id="hamCevap">
+    <pre id="hamJson" class="kart mt-2 mb-0"></pre>
+    <ul class="mt-3">
+        <li>GET /api/hekimler — 200</li>
+        <li>GET /api/uygun-saatler — 200, bozuk istek 400, hizmet yoksa 404</li>
+        <li>GET /api/hayvanlar/{id}/asilar — 200 veya 404</li>
+        <li>POST /api/hayvanlar/{id}/asilar — 201</li>
+        <li>GET /api/rapor/hizmetler — yalnız admin, 200</li>
+    </ul>
+</div>
 
 @section Scripts {
     <script>

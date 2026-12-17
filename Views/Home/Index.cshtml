@@ -3,9 +3,10 @@
     ViewData["Title"] = "Ana Sayfa";
 }
 
-<div class="py-3">
-    <h1 class="display-6">Pati Veteriner Kliniği</h1>
-    <p class="lead">Evcil dostlarınız için randevu alın, aşı takvimini ve muayene notlarını buradan izleyin.</p>
+<section class="karsilama">
+    <p class="kucuk-etiket">Serdivan · Sakarya</p>
+    <h1 class="display-6">Bvet</h1>
+    <p class="lead mb-3">Evcil dostlarınız için randevu alın, aşı takvimini ve muayene notlarını buradan izleyin.</p>
     @if (!string.IsNullOrEmpty(Model.SonHayvan))
     {
         <p class="text-muted">Son baktığınız hayvan: <strong>@Model.SonHayvan</strong></p>
@@ -15,9 +16,9 @@
         <a asp-controller="Hesap" asp-action="Kayit" class="btn btn-success me-2">Üye Ol</a>
         <a asp-controller="Hesap" asp-action="Giris" class="btn btn-outline-success">Giriş Yap</a>
     }
-</div>
+</section>
 
-<h2 class="h4 mt-4">Hizmetler</h2>
+<h2 class="bolum-baslik">Hizmetler</h2>
 <div class="row g-3">
     @foreach (var hizmet in Model.Hizmetler)
     {
@@ -36,7 +37,7 @@
     }
 </div>
 
-<h2 class="h4 mt-4">Hekimler</h2>
+<h2 class="bolum-baslik">Hekimler</h2>
 <div class="row g-3 mb-4">
     @foreach (var hekim in Model.Hekimler)
     {

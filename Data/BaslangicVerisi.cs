@@ -33,7 +33,7 @@ public static class BaslangicVerisi
 
         var klinik = new Klinik
         {
-            Ad = "Pati Veteriner Kliniği",
+            Ad = "Bvet",
             Adres = "Arabacıalanı Mah. Serdivan / Sakarya",
             Telefon = "02641234567",
             Acilis = new TimeOnly(9, 0),

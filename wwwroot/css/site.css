@@ -1,56 +1,15 @@
 :root {
-  --pati-yesil: #1b6b45;
-  --pati-krem: #f6f3ea;
+  --pati-koyu: #1e3a34;
+  --pati-yaprak: #2f6b57;
+  --pati-kil: #c4653a;
+  --pati-kagit: #f3eee4;
+  --pati-murekkep: #1c2421;
 }
 
 html {
   font-size: 14px;
-}
-
-body {
-  background: var(--pati-krem);
-}
-
-.navbar {
-  background: #fff;
-}
-
-.navbar-brand {
-  color: var(--pati-yesil) !important;
-  font-weight: 700;
-}
-
-.btn-success {
-  background-color: var(--pati-yesil);
-  border-color: var(--pati-yesil);
-}
-
-.ucret {
-  color: var(--pati-yesil);
-  font-weight: 700;
-}
-
-.kart {
-  background: #fff;
-  color: #1c1c1c;
-  border: 1px solid #d9d3c3;
-  border-radius: 12px;
-  padding: 1rem 1.1rem;
-  height: 100%;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
-}
-
-.kart h3,
-.kart p {
-  color: inherit;
-}
-
-.asi-uyari {
-  background: #fff8e8;
-  border: 1px solid #efd59a;
-  border-radius: 10px;
-  padding: .75rem 1rem;
-  margin-bottom: 1rem;
+  position: relative;
+  min-height: 100%;
 }
 
 @media (min-width: 768px) {
@@ -59,24 +18,182 @@ body {
   }
 }
 
-.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
 body {
-  margin-bottom: 60px;
+  margin: 0;
+  color: var(--pati-murekkep);
+  background:
+    radial-gradient(circle at top right, rgba(196, 101, 58, .08), transparent 28rem),
+    var(--pati-kagit);
+  font-family: "Segoe UI", sans-serif;
 }
 
-.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+h1, h2, .marka {
+  font-family: Georgia, "Palatino Linotype", serif;
 }
 
-.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
-  text-align: start;
+a {
+  color: var(--pati-yaprak);
+}
+
+a:hover {
+  color: var(--pati-kil);
+}
+
+.ust-serit {
+  background: var(--pati-koyu);
+  border-bottom: 4px solid var(--pati-kil);
+}
+
+.ust-serit .nav-link,
+.ust-serit .navbar-brand,
+.ust-serit .btn-link {
+  color: #f4efe6 !important;
+}
+
+.ust-serit .nav-link {
+  white-space: nowrap;
+  padding-left: .4rem;
+  padding-right: .4rem;
+  font-size: .92rem;
+}
+
+.ust-serit .nav-link:hover,
+.ust-serit .btn-link:hover {
+  color: #f0c7b4 !important;
+}
+
+.marka {
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+
+.marka-rozet {
+  display: inline-grid;
+  place-items: center;
+  width: 1.8rem;
+  height: 1.8rem;
+  margin-right: .4rem;
+  border-radius: 50%;
+  background: var(--pati-kil);
+  color: #fff;
+  font-family: Georgia, serif;
+}
+
+.sayfa {
+  padding-top: 1.25rem;
+  padding-bottom: 2rem;
+}
+
+.karsilama {
+  margin-bottom: 1.5rem;
+  padding: 1.6rem 1.5rem;
+  border-radius: 18px;
+  background: #fffdf8;
+  border: 1px solid #e4d8c4;
+}
+
+.kucuk-etiket {
+  margin-bottom: .35rem;
+  color: var(--pati-kil);
+  font-size: .8rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.bolum-baslik {
+  margin: 1.6rem 0 .8rem;
+  padding-bottom: .35rem;
+  border-bottom: 2px solid #e4d8c4;
+  color: var(--pati-koyu);
+}
+
+.kart {
+  background: #fffdf8;
+  color: var(--pati-murekkep);
+  border: 1px solid #e4d8c4;
+  border-top: 4px solid var(--pati-yaprak);
+  border-radius: 16px;
+  padding: 1rem 1.1rem;
+}
+
+.kart h3,
+.kart p {
+  color: inherit;
+}
+
+code {
+  color: var(--pati-koyu);
+  word-break: break-all;
+}
+
+pre.kart {
+  white-space: pre-wrap;
+  overflow: auto;
+}
+
+.ucret {
+  color: var(--pati-kil);
+  font-weight: 700;
+}
+
+.asi-uyari {
+  background: #fff4ea;
+  border: 1px solid #efc7ad;
+  border-radius: 12px;
+  padding: .75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.table {
+  --bs-table-bg: #fffdf8;
+  border: 1px solid #e4d8c4;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.btn-success,
+.btn-primary {
+  background-color: var(--pati-koyu);
+  border-color: var(--pati-koyu);
+}
+
+.btn-success:hover,
+.btn-primary:hover {
+  background-color: var(--pati-yaprak);
+  border-color: var(--pati-yaprak);
+}
+
+.btn-outline-success,
+.btn-outline-primary {
+  color: var(--pati-koyu);
+  border-color: var(--pati-koyu);
+}
+
+.btn-outline-success:hover,
+.btn-outline-primary:hover {
+  background-color: var(--pati-koyu);
+  border-color: var(--pati-koyu);
+  color: #fff;
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(196, 101, 58, .35);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--pati-yaprak);
+}
+
+.alt-serit {
+  background: var(--pati-koyu);
+  color: #d7e4de;
+  padding: 1rem 0;
+}
+
+.alt-serit .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
 }

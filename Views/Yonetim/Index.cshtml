@@ -1,0 +1,32 @@
+@using VeterinerKlinik.Controllers
+@model List<YonetimController.KullaniciSatiri>
+<h2>Yönetim</h2>
+<div class="row g-3 mb-4">
+    <div class="col"><div class="kart"><div class="text-muted">Klinik</div><strong>@ViewBag.Klinik</strong></div></div>
+    <div class="col"><div class="kart"><div class="text-muted">Hizmet</div><strong>@ViewBag.Hizmet</strong></div></div>
+    <div class="col"><div class="kart"><div class="text-muted">Hekim</div><strong>@ViewBag.Hekim</strong></div></div>
+    <div class="col"><div class="kart"><div class="text-muted">Hayvan</div><strong>@ViewBag.Hayvan</strong></div></div>
+    <div class="col"><div class="kart"><div class="text-muted">Randevu</div><strong>@ViewBag.Randevu</strong></div></div>
+</div>
+<p>
+    <a asp-controller="Klinik" asp-action="Index">Klinikler</a> ·
+    <a asp-controller="Hizmet" asp-action="Index">Hizmetler</a> ·
+    <a asp-controller="Hekim" asp-action="Index">Hekimler</a> ·
+    <a asp-controller="Rapor" asp-action="Index">Rapor</a>
+</p>
+<h3 class="h5">Kullanıcılar ve MCP anahtarları</h3>
+<p class="text-muted">Anahtarlar veritabanında üretilir, repoya yazılmaz. MCP Inspector'da <code>Authorization: Bearer anahtar</code> başlığı kullanılır.</p>
+<table class="table bg-white">
+    <thead><tr><th>Ad</th><th>E-posta</th><th>Rol</th><th>MCP anahtarı</th></tr></thead>
+    <tbody>
+        @foreach (var k in Model)
+        {
+            <tr>
+                <td>@k.AdSoyad</td>
+                <td>@k.Eposta</td>
+                <td>@k.Rol</td>
+                <td><code>@k.McpAnahtari</code></td>
+            </tr>
+        }
+    </tbody>
+</table>

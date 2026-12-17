@@ -1,4 +1,4 @@
-# Pati Veteriner Kliniği — Randevu ve Hasta Takip Sistemi
+# Bvet — Randevu ve Hasta Takip Sistemi
 
 - **Öğrenci numarası:** b241210103
 - **Ad soyadı:** Berat Karahan
