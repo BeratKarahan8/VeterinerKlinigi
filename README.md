@@ -3,7 +3,7 @@
 - **Öğrenci numarası:** b241210103
 - **Ad soyadı:** Berat Karahan
 - **Ders grubu:** 1B
-- **GitHub:** https://github.com/BeratKarahan8/VeterinerKlinik
+- **GitHub:** https://github.com/BeratKarahan8/VeterinerKlinigi
 
 ASP.NET Core MVC (.NET 10) ile yazılmış veteriner kliniği uygulaması. Klinik, hizmet, hekim, evcil hayvan, aşı ve randevu buradan yönetilir. Randevu **Bekliyor** durumunda açılır; ilgili hekim onaylar, reddeder veya muayene notu girer.
 
@@ -46,7 +46,21 @@ erDiagram
 
 ## Ekran görüntüleri
 
-Sunumdan önce buraya eklenecek: ana sayfa, randevu saat listesi, hekim paneli, rapor JSON'u ve MCP Inspector çağrısı.
+Ana sayfa:
+
+![Ana sayfa](ekran/ana-sayfa.png)
+
+Randevu listesi:
+
+![Randevularım](ekran/randevularim.png)
+
+Hekim paneli:
+
+![Hekim paneli](ekran/hekim-paneli.png)
+
+Hizmet raporu:
+
+![Hizmet raporu](ekran/rapor.png)
 
 ## REST API
 
@@ -94,3 +108,7 @@ Başlık: `Authorization: Bearer ...` (anahtar Profil sayfasında, depoya yazıl
 Çakışma örneği: Pamuk, hizmet 1, hekim 1, `2026-12-04T10:00` → "Bu saat dolu. Büşra Karakaş 10:00-10:30 arasında başka bir randevuda."
 
 Inspector: `npx @modelcontextprotocol/inspector` — transport Streamable HTTP, URL yukarıdaki adres, header'a Bearer anahtarı.
+
+`asi_takvimi` aracı, hayvan adı Pamuk:
+
+![MCP Inspector](ekran/mcp-inspector.png)

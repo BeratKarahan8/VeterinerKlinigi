@@ -11,7 +11,7 @@ using VeterinerKlinik.Data;
 namespace VeterinerKlinik.Migrations
 {
     [DbContext(typeof(UygulamaDbContext))]
-    [Migration("20261203142158_KlinikModulu")]
+    [Migration("20261208161713_KlinikModulu")]
     partial class KlinikModulu
     {
         /// <inheritdoc />
